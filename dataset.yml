@@ -1,0 +1,5 @@
+train : /home/suneel-reddy-sannala/Documents/edge_detection/train
+val : /home/suneel-reddy-sannala/Documents/edge_detection/val
+
+nc : 1
+names : ['doc']
