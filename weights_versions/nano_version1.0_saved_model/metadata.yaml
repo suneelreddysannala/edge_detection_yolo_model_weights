@@ -1,0 +1,21 @@
+description: Ultralytics YOLO11n-seg model trained on /home/suneel-reddy-sannala/Documents/yolo_segmentation_training_version2/dataset.yml
+author: Ultralytics
+date: '2025-12-15T11:50:43.596145'
+version: 8.3.231
+license: AGPL-3.0 License (https://ultralytics.com/license)
+docs: https://docs.ultralytics.com
+stride: 32
+task: segment
+batch: 1
+imgsz:
+- 640
+- 640
+names:
+  0: doc
+args:
+  batch: 1
+  fraction: 1.0
+  half: false
+  int8: false
+  nms: false
+channels: 3

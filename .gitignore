@@ -42,7 +42,7 @@ datasets/
 
 *.onnx
 *.engine
-*.tflite
+
 
 # ================================
 # Logs & outputs
